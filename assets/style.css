@@ -1,0 +1,43 @@
+/* Farben und Schriften der App (DS.swift, Modus Graphite). */
+@font-face { font-family: "Archivo"; font-weight: 400; src: url(Archivo-Regular.ttf); font-display: swap; }
+@font-face { font-family: "Archivo"; font-weight: 700; src: url(Archivo-Bold.ttf); font-display: swap; }
+@font-face { font-family: "Archivo"; font-weight: 900; src: url(Archivo-Black.ttf); font-display: swap; }
+@font-face { font-family: "Big Shoulders Display"; font-weight: 900; src: url(BigShouldersDisplay-Black.ttf); font-display: swap; }
+@font-face { font-family: "Space Mono"; font-weight: 400; src: url(SpaceMono-Regular.ttf); font-display: swap; }
+@font-face { font-family: "Space Mono"; font-weight: 700; src: url(SpaceMono-Bold.ttf); font-display: swap; }
+
+:root {
+  --base: #2b2b30; --border: #4d4d54; --text: #f4f2ea; --secondary: #c2c1ba;
+  --accent: #ff4f00; --accent-end: #c73e00; --on-accent: #0b0b0c;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--base); color: var(--secondary); font: 400 17px/1.55 "Archivo", system-ui, sans-serif; }
+header, main { max-width: 42rem; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 16px; }
+main { padding-bottom: 80px; }
+a { color: var(--text); text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+strong { color: var(--text); }
+
+.bar { display: flex; justify-content: space-between; gap: 16px; font: 400 13px "Space Mono", monospace; }
+.bar a { display: inline-flex; align-items: center; min-height: 44px; }
+.bar a:first-child { color: var(--accent); text-decoration: none; }
+.bar a:first-child:hover { text-decoration: underline; }
+
+h1 { margin: 4px 0 28px; padding-bottom: 12px; border-bottom: 1px solid var(--border); color: var(--text);
+     font-weight: 900; font-size: clamp(1.75rem, 7.5vw, 3rem); line-height: 1.05; letter-spacing: -.02em; text-transform: uppercase; hyphens: auto; }
+h2 { margin: 44px 0 8px; color: var(--text); font-weight: 900; font-size: 1.3rem; line-height: 1.2; text-wrap: balance; }
+p { margin: 0 0 16px; }
+ul { margin: 0 0 16px; padding: 0; list-style: none; }
+li { padding: 10px 0; border-top: 1px solid var(--border); }
+li:last-child { border-bottom: 1px solid var(--border); }
+
+.start { padding-top: 48px; }
+.hundred { margin: 0; border: 0; padding: 0; font: 900 clamp(9rem, 48vw, 18rem)/.85 "Big Shoulders Display", sans-serif; letter-spacing: -.02em;
+  background: linear-gradient(var(--accent), var(--accent-end)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.name { margin: 20px 0 40px; color: var(--text); font-weight: 900; font-size: 1.75rem; line-height: 1.1; text-transform: uppercase; }
+.languages { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 40px 32px; }
+.buttons { display: grid; gap: 10px; margin-top: 20px; }
+.buttons a { display: flex; align-items: center; min-height: 56px; padding: 0 20px; border: 2px solid var(--text); font: 700 15px "Space Mono", monospace; text-transform: uppercase; text-decoration: none; }
+.buttons a:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
